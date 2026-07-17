@@ -14,4 +14,4 @@ This project demonstrates thread creation, mutex synchronization, deadlock creat
 gcc phase1.c -pthread -o phase1
 ./phase1
 
-## for phases 1 and 2: thread, account, and transaction counts can be manipulated within the code itself above the teller_thread
+*for phases 1 and 2: thread, account, and transaction counts can be manipulated within the code itself above the teller_thread*
